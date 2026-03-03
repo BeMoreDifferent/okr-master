@@ -1,6 +1,6 @@
 ---
 name: okr-master
-description: Generates, structures, validates, and rewrites Objectives and Key Results (OKRs) from raw user input. Use when the user needs to create OKRs, convert tasks into goals, or pressure-test existing OKRs against market realities.
+description: Helps teams define, validate, and rewrite Objectives and Key Results (OKRs) with reliable outcome-driven structure and cross-organizational consistency.
 ---
 
 # OKR Master Execution Skill
